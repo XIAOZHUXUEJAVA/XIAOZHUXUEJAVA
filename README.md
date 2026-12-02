@@ -9,7 +9,7 @@ AI · Backend Development
 
 $ contact
 Email: xiaozhuzhulzq@163.com
-Blog:  https://piggy-blog.vercel.app/
+Blog:  https://xiaozhulzq.netlify.app/
 
 $ echo "Stay curious. Keep exploring."
 ```
